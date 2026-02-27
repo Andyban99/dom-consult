@@ -1,65 +1,134 @@
+import Navbar from "@/components/Navbar";
 import Image from "next/image";
 
 export default function Home() {
+  const clientLogos = [
+    { src: "/images/logos/pgkim.png", alt: "PGKiM" },
+    { src: "/images/logos/hgsm.png", alt: "HGSM" },
+    { src: "/images/logos/pwk.png", alt: "PWK" },
+    { src: "/images/logos/pgkim.png", alt: "PGKiM" },
+    { src: "/images/logos/hgsm.png", alt: "HGSM" },
+    { src: "/images/logos/pwk.png", alt: "PWK" },
+    { src: "/images/logos/tbs.png", alt: "TBS" },
+  ];
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-white font-[family-name:var(--font-be-vietnam-pro)]">
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="relative overflow-visible bg-gradient-to-b from-[#6B7AD4] to-[#8B99E0] px-4 pb-8 pt-24">
+        <div className="mx-auto max-w-6xl">
+          {/* Text Content */}
+          <div className="relative mx-auto max-w-5xl text-center">
+            {/* ERP Badge */}
+            <div className="absolute -left-16 top-0 hidden xl:block">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-lg">
+                <Image src="/images/hero/erp.png" alt="ERP" width={28} height={28} className="object-contain" />
+              </div>
+            </div>
+
+            {/* CRM Badge */}
+            <div className="absolute -right-16 top-4 hidden xl:block">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-lg">
+                <Image src="/images/hero/crm.png" alt="CRM" width={28} height={28} className="object-contain" />
+              </div>
+            </div>
+
+            <h1 className="text-2xl font-semibold text-white md:text-3xl lg:text-[38px]">
+              ERP-Lösung für die Wohnungswirtschaft – Neue Technologien nutzen und Vorhandenes sinnvoll ergänzen
+            </h1>
+
+            <p className="mt-3 text-sm text-white/90 md:text-base">
+              Die umfassenden IT-Lösungen aus den Bereichen ERP, BI, BPM, CRM und Mobile Services
+            </p>
+
+            <button className="mt-4 rounded-full border-2 border-white bg-transparent px-6 py-2 text-sm font-medium text-white transition-all hover:bg-white hover:text-[#6B7AD4]">
+              Mehr Erfahren
+            </button>
+          </div>
+
+          {/* Mockup with Badges */}
+          <div className="relative mt-6">
+            {/* BPM Badge */}
+            <div className="absolute left-[5%] top-4 hidden lg:block">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-lg">
+                <Image src="/images/hero/bpm.png" alt="BPM" width={32} height={32} className="object-contain" />
+              </div>
+            </div>
+
+            {/* BI Badge */}
+            <div className="absolute right-[5%] top-12 hidden lg:block">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-lg">
+                <Image src="/images/hero/bi.png" alt="BI" width={32} height={32} className="object-contain" />
+              </div>
+            </div>
+
+            <div className="flex justify-center overflow-visible">
+              <Image
+                src="/images/hero/mockup.png"
+                alt="Dashboard Mockup"
+                width={1100}
+                height={660}
+                className="relative z-20 mb-[-120px] h-auto w-full max-w-5xl -translate-x-[12%]"
+                priority
+              />
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Stats Section */}
+      <section className="relative bg-white px-4 pb-16 pt-24">
+        <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-12 md:gap-20 lg:gap-32">
+          <div className="flex items-baseline gap-3">
+            <span className="text-5xl font-light text-[#6B7AD4]">20</span>
+            <span className="text-sm text-gray-500">
+              Jahre auf dem
+              <br />
+              Markt
+            </span>
+          </div>
+          <div className="flex items-baseline gap-3">
+            <span className="text-5xl font-light text-[#6B7AD4]">50</span>
+            <span className="text-sm text-gray-500">
+              qualifizierte
+              <br />
+              Fachkräfte
+            </span>
+          </div>
+          <div className="flex items-baseline gap-3">
+            <span className="text-5xl font-light text-[#6B7AD4]">200</span>
+            <span className="text-sm text-gray-500">
+              durchgeführte
+              <br />
+              Projekte
+            </span>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* Client Logos Section */}
+      <section className="bg-[#F0F2FA] px-4 py-10">
+        <div className="mx-auto max-w-6xl">
+          <div className="flex items-center justify-center gap-10 md:gap-14">
+            {clientLogos.map((logo, index) => (
+              <div key={index} className="flex-shrink-0">
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  width={100}
+                  height={50}
+                  className="h-10 w-auto object-contain opacity-50 grayscale"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Page Content */}
+      <main className="min-h-[20vh] bg-white" />
     </div>
   );
 }
