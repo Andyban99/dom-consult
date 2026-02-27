@@ -35,8 +35,12 @@ export default function Home() {
               </div>
             </div>
 
-            <h1 className="text-2xl font-semibold text-white md:text-3xl lg:text-[38px]">
-              ERP-Lösung für die Wohnungswirtschaft – Neue Technologien nutzen und Vorhandenes sinnvoll ergänzen
+            <h1 className="text-2xl font-semibold leading-tight text-white md:text-3xl lg:text-[38px]">
+              ERP-Lösung für die Wohnungswirtschaft
+              <br />
+              Neue Technologien nutzen und
+              <br />
+              Vorhandenes sinnvoll ergänzen
             </h1>
 
             <p className="mt-3 text-sm text-white/90 md:text-base">
